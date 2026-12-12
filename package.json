@@ -54,12 +54,12 @@
 		"xdg-basedir": "^5.1.0"
 	},
 	"devDependencies": {
-		"ava": "^4.3.0",
+		"ava": "^8.6.0",
 		"clear-module": "^4.1.2",
 		"fixture-stdout": "^0.2.1",
 		"mock-require": "^3.0.3",
 		"strip-ansi": "^7.0.1",
-		"xo": "^0.59.3"
+		"xo": "^5.0.1"
 	},
 	"ava": {
 		"timeout": "20s",
