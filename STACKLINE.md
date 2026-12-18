@@ -5,8 +5,8 @@ Independent Stackline maintenance of `update-notifier@6.0.2`. Original authors, 
 ## Install and migrate
 
 ```sh
-npm install @stackline/update-notifier@1.0.4
-npm install update-notifier@npm:@stackline/update-notifier@1.0.4
+npm install @stackline/update-notifier@1.0.5
+npm install update-notifier@npm:@stackline/update-notifier@1.0.5
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.
